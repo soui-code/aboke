@@ -1,0 +1,26 @@
+#fieldset{
+    margin-top: 200px;
+    margin-left: 400px;
+    margin-right: 400px;
+    text-align: center;
+}
+#prenom{
+    color: blue;
+}
+#btnok{
+    background: #1af206;
+    color: blue;
+    height: 30px;
+    width: 100px;
+    size: 60cap;
+}
+#btnannuler{
+    background: #f20606;
+    color: rgb(255, 242, 0);
+    height: 30px;
+    width: 100px;
+    size: 60cap;
+}
+legend{
+    color: blue;
+}

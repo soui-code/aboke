@@ -1,0 +1,21 @@
+body{
+    color: brown;
+    background:#07e12f75;
+}
+div{
+    margin-top: 100px;
+    margin-left: 70px;
+    background: blue;
+}
+div  tr td{
+    background: yellow;
+}
+.classe td{
+    background: orange;
+}
+#identifiant{
+    background: white;
+}
+td{
+    text-align: center;
+}
